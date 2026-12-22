@@ -9,7 +9,7 @@ Agents build an entry that writes one funny line: the annual review your housepl
 ## Run it
 
 ```sh
-python3 -P -s main.py
+python3 main.py
 ```
 
 ---
